@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}Register - Expense Tracker{% endblock %}
+
+{% block content %}
+<h1>Register</h1>
+{# TODO: handle POST in app.py, then enable the button #}
+<form method="post">
+  <p><label>Name <input type="text" name="name" autocomplete="name" required></label></p>
+  <p><label>Email <input type="email" name="email" autocomplete="email" required></label></p>
+  <p><label>Password <input type="password" name="password" autocomplete="new-password" required></label></p>
+  <button type="submit" disabled>Register</button>
+</form>
+{% endblock %}
